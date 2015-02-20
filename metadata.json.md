@@ -1,0 +1,10 @@
+```js
+{
+  "idtype" : "438eef56-06c2-4ece-b516-16937ef42208",
+  "description":"Append textbox to content",
+  "label": "Textbox",
+  "icon" : "icon.png",
+  "external_scripts" : ["lib_external/raptor/raptor.js"],
+  "external_css" : ["lib_external/raptor/raptor-front-end.min.css"]
+}
+```
