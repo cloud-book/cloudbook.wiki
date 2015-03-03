@@ -18,13 +18,20 @@
     /components
     |   |--- core
     |   |--- images
+    |   |      |--- core.js 
+    |   |      |--- metadata.json
     |   |      |--- lib 
-    |   |      |--- lib_external #Utilities used by the component (editor) 
+    |   |      |--- lib_external #Utilities used by the component (editor)
+    |   |      |--- i18n # Translations 
     |   |--- text
+    |   |      |--- core.js 
+    |   |      |--- metadata.json
     |   |      |--- lib          #Utilities used by the component (editor)
     |   |      |--- lib_external #Utilities used by the component (editor) 
+    |   |      |--- i18n # Translations 
     |   |--- questions           #interactive components
     |   |      |--- queries
+    |   |              |--- ...
     |   |      |--- truefalse
     |   |      |--- multiselect
     |   |      |--- imageselect
@@ -44,6 +51,9 @@
     |         |--- media
     /js
     |   |--- lib            #libraries created by the project
+    |   |     |--- core     # Core class 
+    |   |     |--- gui      # Class responsible of element UI (menu, i18n, etc)
+    |   |     |--- util     # Class files with utils
     |   |--- lib_external   #External libraries used like "jquery"
     /themes                 #Editor theme
     |   |--- editor
