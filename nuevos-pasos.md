@@ -27,6 +27,7 @@ git fetch upstream
 git checkout master
 git merge upstream/master
 git checkout -b NOMBREDELARAMA
+git push origin NOMBREDELARAMA:NOMBREDELARAMA
 ```
 
 ## Trabajo diario
