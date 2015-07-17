@@ -36,7 +36,7 @@ git checkout $ACTBRANCH
 cd /tmp
 git clone https://github.com/cloud-book/cloudbook.git
 cd cloudbook
-git pull https:https://github.com/USUARIODEQUIENVALIDAR/cloudbook.git NOMBREDELARAMA
+git pull https://github.com/USUARIODEQUIENVALIDAR/cloudbook.git NOMBREDELARAMA
 cd src; npm install; cd ..
 nw0.12 src
 ```
