@@ -12,7 +12,7 @@ instalar el nw0.12 desde el ppa
 ```sh
 sudo add-apt-repository ppa:llxdev/trusty
 sudo apt-get update
-sudo apt-get install nw0.12
+sudo apt-get install nwjs0.12
 ```
 
 ## Empezar una nueva funcionalidad
