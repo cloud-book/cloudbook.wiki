@@ -8,6 +8,12 @@ git clone https://github.com/NOMBREDEUSUARIOENGITHUB/cloudbook.git
 ```sh
 git remote add upstream https://github.com/cloud-book/cloudbook.git
 ```
+instalar el nw0.12 desde el ppa
+```sh
+sudo add-apt-repository ppa:llxdev/trusty
+sudo apt-get update
+sudo apt-get install nw0.12
+```
 
 ## Empezar una nueva funcionalidad
 * Actualizar la rama master y crear una rama nueva
@@ -31,6 +37,6 @@ cd /tmp
 git clone https://github.com/cloud-book/cloudbook.git
 cd cloudbook
 git pull https:https://github.com/USUARIODEQUIENVALIDAR/cloudbook.git NOMBREDELARAMA
-npm install ; cd src; npm install; cd ..
-
+cd src; npm install; cd ..
+nw0.12 src
 ```
