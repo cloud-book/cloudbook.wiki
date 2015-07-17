@@ -8,7 +8,7 @@ git clone https://github.com/NOMBREDEUSUARIOENGITHUB/cloudbook.git
 ```sh
 git remote add upstream https://github.com/cloud-book/cloudbook.git
 ```
-instalar el nw0.12 desde el ppa
+* instalar el nw0.12 desde el ppa
 ```sh
 sudo add-apt-repository ppa:llxdev/trusty
 sudo apt-get update
