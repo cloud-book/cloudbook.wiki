@@ -8,6 +8,11 @@ git clone https://github.com/NOMBREDEUSUARIOENGITHUB/cloudbook.git
 ```sh
 git remote add upstream https://github.com/cloud-book/cloudbook.git
 ```
+* instalar nodejs y gulp
+```sh
+sudo apt-get install nodejs npm
+sudo npm install gulp -g
+```
 * instalar el nw0.12 desde el ppa
 ```sh
 sudo add-apt-repository ppa:llxdev/trusty
