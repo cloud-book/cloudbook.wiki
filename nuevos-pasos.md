@@ -23,7 +23,7 @@ sudo npm install gulp -g
 ```sh
 sudo add-apt-repository ppa:llxdev/trusty
 sudo apt-get update
-sudo apt-get install nwjs0.12
+sudo apt-get install nwjs0.12-codecs-extra
 ```
 **Paso 7** : Instalar las dependencias del proyecto
 ```sh
