@@ -1,8 +1,8 @@
-instalr el git
-link de nodejs a node
-permisos de la carpeta tmp del usuario
-hacer npm install en la carpeta principal
-hacer el npm install en la carpeta del proyecto
+* instalr el git
+* link de nodejs a node
+* permisos de la carpeta tmp del usuario
+* hacer npm install en la carpeta principal
+* hacer el npm install en la carpeta del proyecto
 
 
 ##Colaboradores nuevos
