@@ -16,6 +16,6 @@ En caso de que sean tareas muy largas se puede crear un checklist para definir t
 Hay que crear un checklist llamado *test* que contendra todas las pruebas que tiene que pasar para que el funcionamiento sea correcto.
 
 ## Etiquetas
-Rojo : Etiquetas urgentes. Bugs.
-Amarillo : Etiquetas de vigilancia.
-Moradas : Etiquetas para relacionar targetas. Aquellas que tengan el mismo nombre estaran agrupadas entre si.
+* Rojo : Etiquetas urgentes. Bugs.
+* Amarillo : Etiquetas de vigilancia.
+* Moradas : Etiquetas para relacionar targetas. Aquellas que tengan el mismo nombre estaran agrupadas entre si.
