@@ -55,7 +55,7 @@ for x in `git branch | tr "\n" " " | sed -e "s%\*%%g"`; do git checkout $x; git 
 git checkout $ACTBRANCH
 ```
 ## Propuesta de aceptación de cambios
-Se realizara un pull request a la rama master. Dicho pull request se aceptara previa validacion por una parte del equipo de desarrollo principal.
+Se realizara un pull request a la rama master. Dicho pull request se podrá aceptar previa validación por una parte del equipo de desarrollo principal.
 
 ## Pasos para la validación (Solo para equipo de desarrollo principal)
 ```sh
