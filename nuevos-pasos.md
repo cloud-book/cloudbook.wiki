@@ -55,7 +55,9 @@ for x in `git branch | tr "\n" " " | sed -e "s%\*%%g"`; do git checkout $x; git 
 git checkout $ACTBRANCH
 ```
 ## Propuesta de aceptación de cambios
-## Pasos para la validación
+Se realizara un pull request a la rama master. Dicho pull request se aceptara previa validacion por una parte del equipo de desarrollo principal.
+
+## Pasos para la validación (Solo para equipo de desarrollo principal)
 ```sh
 cd /tmp
 git clone https://github.com/cloud-book/cloudbook.git
