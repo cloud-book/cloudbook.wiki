@@ -54,7 +54,8 @@ ACTBRANCH=$(git branch | grep "*" | sed -e "s%^* %%g")
 for x in `git branch | tr "\n" " " | sed -e "s%\*%%g"`; do git checkout $x; git merge upstream/master ; done
 git checkout $ACTBRANCH
 ```
-## Pasos para la validacion
+## Propuesta de aceptación de cambios
+## Pasos para la validación
 ```sh
 cd /tmp
 git clone https://github.com/cloud-book/cloudbook.git
