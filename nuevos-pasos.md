@@ -1,12 +1,11 @@
-* instalr el git
-* link de nodejs a node
 * permisos de la carpeta tmp del usuario
-* hacer npm install en la carpeta principal
-* hacer el npm install en la carpeta del proyecto
-
 
 ##Colaboradores nuevos
 * Forkear el proyecto cloudbook
+* Instalar git en la maquina local
+```sh
+sudo apt-get install git
+```
 * Git clone de tu copia en github desde tu ordenador. 
 ```sh
 git clone https://github.com/NOMBREDEUSUARIOENGITHUB/cloudbook.git
@@ -18,6 +17,7 @@ git remote add upstream https://github.com/cloud-book/cloudbook.git
 * instalar nodejs y gulp
 ```sh
 sudo apt-get install nodejs npm
+sudo ln -s /usr/bin/nodejs /usr/bin/node
 sudo npm install gulp -g
 ```
 * instalar el nw0.12 desde el ppa
@@ -26,6 +26,17 @@ sudo add-apt-repository ppa:llxdev/trusty
 sudo apt-get update
 sudo apt-get install nwjs0.12
 ```
+* Instalar las dependencias del proyecto
+```sh
+npm install; cd src; npm install; cd ..
+```
+### En caso de error.
+En caso de que nos de error al hacer el npm puede ser debido a que la carpeta tmp de tu carpeta personal este tenga como propietario root. En este caso hay que devolverle el propietario a dicha carpeta
+```sh
+sudo chown $USER:$USER $HOME/tmp
+```
+
+***
 
 ## Empezar una nueva funcionalidad
 * Actualizar la rama master y crear una rama nueva
